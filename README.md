@@ -1,5 +1,11 @@
 # EduPredict AI
 
+## Live app and project guide
+
+- [Open the published Vercel app](https://edupredict-ai-two.vercel.app/)
+- [Download the Word project report](./docs/project-report.docx?raw=true)
+
+
 Explore how attendance and assessment trends can guide a supportive classroom conversation. This demo does not predict outcomes or use real student records.
 
 ## Run
